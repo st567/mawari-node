@@ -8,7 +8,7 @@ Simple script for installing and managing Mawari Node with Russian and English l
 
 ### 🚀 Быстрый запуск / Quick Launch
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/your-repo/mawari-node/master/mawari_node.sh)
+bash <(curl -s https://raw.githubusercontent.com/st567/mawari-node/master/mawari_node.sh)
 ```
 
 ---
